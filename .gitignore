@@ -1,0 +1,15 @@
+.vs/
+out/
+build/
+Debug/
+Release/
+x64/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exe
+*.user
